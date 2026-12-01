@@ -11,7 +11,7 @@
   
   <default remote="seL4" revision="master"/>
   
-  <project name="camkes-tool.git" path="projects/camkes-tool" revision="23b7818c6c56a35fc6b5bafd642ff47d4226945f" upstream="master" dest-branch="master">
+  <project name="camkes-tool.git" path="projects/camkes-tool" revision="30f11e27a940ebfc21ad87eec429bd1fce2434d8" upstream="master" dest-branch="master">
     <linkfile src="docs/index.md" dest="camkes_README.md"/>
   </project>
   <project name="camkes-vm-examples.git" path="projects/vm-examples" revision="75ad0399f9862e218170fa355ec84f1f910179a3" upstream="master" dest-branch="master">
