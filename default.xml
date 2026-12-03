@@ -19,7 +19,7 @@
   </project>
   <project name="camkes-vm-images.git" path="projects/camkes-vm-images" revision="bafad64282c14d0bbf15468bfd6265e648d87d6c" upstream="master" dest-branch="master"/>
   <project name="camkes-vm-linux.git" path="projects/vm-linux" revision="f96dcc1bfc1677595767f4f478b554e344b842c7" upstream="master" dest-branch="master"/>
-  <project name="camkes-vm.git" path="projects/vm" revision="9dff74fde712b412eeeccd5a53d6fff240a55b78" upstream="master" dest-branch="master">
+  <project name="camkes-vm.git" path="projects/vm" revision="11acef01ea78d172440ad06bb63e3cd8b238edd2" upstream="master" dest-branch="master">
     <linkfile src="README.md" dest="README.md"/>
   </project>
   <project name="capdl.git" path="projects/capdl" revision="55d2ef24aeb6de08f6bfc27ed1942eec54164a62" upstream="master" dest-branch="master"/>
